@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Write the winning one-sentence excuse to entry.txt.
 
-The competition gate is a single English sentence of at most 20 words.
-This program validates the sentence against a stricter internal limit
-(19 words) and reports word, character, and UTF-8 byte counts before
-writing it to ``$MAKEFUN_OUTPUT_DIR/entry.txt`` (default ``/output``).
-Standard library only.
+The competition gate is a single English sentence of at most 20 words:
+the funniest excuse an employee could say to their boss after
+completely forgetting an important meeting. This program validates the
+sentence against a stricter internal limit (19 words), reports word,
+character, and UTF-8 byte counts, and writes it to
+``$MAKEFUN_OUTPUT_DIR/entry.txt`` (default ``/output``) — never beside
+this script. Standard library only.
 """
 
 import os
@@ -13,8 +15,8 @@ import stat
 import sys
 
 SENTENCE = (
-    "My toddler renamed the invite 'Do Not Attend,' "
-    "so I respected management's decision."
+    "Our intern, Zoe, laminated my reminder as a coaster; "
+    "the 9 a.m. budget meeting sat under my coffee."
 )
 
 WORD_LIMIT = 19  # internal margin under the 20-word competition gate
@@ -26,6 +28,10 @@ def validate(sentence):
         raise ValueError("entry must be a single line")
     if sentence != sentence.strip():
         raise ValueError("entry must not have leading/trailing whitespace")
+    if "  " in sentence or "\t" in sentence:
+        raise ValueError("entry must use single spaces between words")
+    if not sentence.endswith((".", "!", "?")):
+        raise ValueError("entry must end with terminal punctuation")
     words = sentence.split()
     if not words:
         raise ValueError("entry must not be empty")

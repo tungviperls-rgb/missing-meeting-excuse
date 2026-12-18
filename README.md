@@ -13,14 +13,16 @@ then how natural the line sounds spoken aloud.
 
 ## The entry
 
-> My toddler renamed the invite 'Do Not Attend,' so I respected
-> management's decision.
+> Our intern, Zoe, laminated my reminder as a coaster; the 9 a.m. budget
+> meeting sat under my coffee.
 
-13 words, one line, one scene, one reversal: a second person causes the
-miss, the renamed invite is concrete evidence, and the closer quietly
-promotes the toddler to management.
+18 words, 99 characters, 99 UTF-8 bytes — one line, one desk scene, one
+reversal: a named second person causes the miss with an irreversible
+act, the laminated coaster under the coffee cup is concrete physical
+evidence, and the closer traps the whole budget meeting under the coffee.
 
-Eighteen genuinely different variants (different humor mechanisms) were
+Eighteen genuinely different variants (different premises and humor
+mechanisms, none repeating the earlier toddler/invite-rename idea) were
 drafted and scored against each other before this one was picked; the
 full internal competition, with per-variant scores and the reasoning
 behind the winner, is recorded in [`variants.md`](variants.md).
@@ -33,10 +35,11 @@ Requires Python 3, standard library only.
 python3 main.py
 ```
 
-The program validates the sentence (single line, at most 19 words —
-a safety margin under the 20-word gate), prints the word, character,
-and UTF-8 byte counts, and writes the sentence to `entry.txt` inside
-`$MAKEFUN_OUTPUT_DIR` (default `/output`, created if needed, mode 0644).
+The program validates the sentence (single line, single spaces, terminal
+punctuation, at most 19 words — a safety margin under the 20-word gate),
+prints the word, character, and UTF-8 byte counts, and writes the
+sentence to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` (default `/output`,
+created if needed, mode 0644). It never writes beside the script.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
