@@ -11,21 +11,23 @@ could actually say to their boss after completely forgetting an important
 meeting. Entries are judged pairwise on humor first, then originality,
 then how natural the line sounds spoken aloud.
 
-## The entry
+## The entry (v3)
 
-> Our intern, Zoe, laminated my reminder as a coaster; the 9 a.m. budget
-> meeting sat under my coffee.
+> My son's principal confiscated my phone at 8:30; it served detention
+> through your 9 a.m. meeting.
 
-18 words, 99 characters, 99 UTF-8 bytes — one line, one desk scene, one
-reversal: a named second person causes the miss with an irreversible
-act, the laminated coaster under the coffee cup is concrete physical
-evidence, and the closer traps the whole budget meeting under the coffee.
+16 words, 97 characters, 97 UTF-8 bytes — one line, one school-drop-off
+scene, one reversal: a second person (the principal) causes the miss
+with an act that cannot be undone in time, two clock times (8:30 and
+9 a.m.) make it a concrete report, and the closer puts the phone itself
+in detention for the whole meeting.
 
 Eighteen genuinely different variants (different premises and humor
-mechanisms, none repeating the earlier toddler/invite-rename idea) were
-drafted and scored against each other before this one was picked; the
-full internal competition, with per-variant scores and the reasoning
-behind the winner, is recorded in [`variants.md`](variants.md).
+mechanisms, none repeating the earlier toddler/invite-rename idea or the
+v2 intern/coaster idea) were drafted and scored against each other
+before this one was picked; the full internal competition, with
+per-variant scores and the reasoning behind the winner, is recorded in
+[`variants.md`](variants.md).
 
 ## How to run
 
@@ -39,7 +41,9 @@ The program validates the sentence (single line, single spaces, terminal
 punctuation, at most 19 words — a safety margin under the 20-word gate),
 prints the word, character, and UTF-8 byte counts, and writes the
 sentence to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` (default `/output`,
-created if needed, mode 0644). It never writes beside the script.
+created if needed, mode 0644). It never writes beside the script, and it
+reads the written file back to verify it matches the validated sentence
+before reporting success.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py

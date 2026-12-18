@@ -15,8 +15,8 @@ import stat
 import sys
 
 SENTENCE = (
-    "Our intern, Zoe, laminated my reminder as a coaster; "
-    "the 9 a.m. budget meeting sat under my coffee."
+    "My son's principal confiscated my phone at 8:30; "
+    "it served detention through your 9 a.m. meeting."
 )
 
 WORD_LIMIT = 19  # internal margin under the 20-word competition gate
@@ -60,7 +60,8 @@ def main():
     os.replace(tmp_path, output_path)
 
     # Read back and verify the file on disk is exactly the validated
-    # single line before reporting success.
+    # single line before reporting success, so a truncated or corrupted
+    # write can never pass silently.
     with open(output_path, "r", encoding="utf-8") as handle:
         written = handle.read()
     if written != SENTENCE + "\n":

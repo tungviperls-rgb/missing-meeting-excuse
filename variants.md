@@ -1,4 +1,4 @@
-# Internal competition — v2
+# Internal competition — v3
 
 Competition: one English sentence, at most 20 words — the funniest excuse
 an employee could say to their boss after completely forgetting an
@@ -7,75 +7,89 @@ how natural the line sounds spoken aloud.
 
 Internal gate: at most 19 words (margin under the 20-word gate). Every
 variant below was counted three ways — words, characters, and UTF-8
-bytes — and all 18 pass with margin. None repeats the v1 premise
-(toddler renaming the invite), and none uses a crowd-default premise
-(alarm that did not ring, traffic, a cat killing the wifi, or a plain
-calendar clash).
+bytes — by script, and all 18 pass with margin. None repeats the v1
+premise (toddler renaming the invite "Do Not Attend"), the v2 winner
+(intern Zoe laminating the reminder as a coaster), or any variant
+already eliminated in the v1/v2 internal competitions, and none uses a
+crowd-default premise (alarm that did not ring, traffic, a cat killing
+the wifi, or a plain calendar clash).
 
 Scoring (each /10): **H** humor, **O** originality, **N** natural spoken
 delivery, **C** craft — one single scene, a second person or object
 actively causing the twist, a consequence that cannot be undone, a
-reversing closer of 4–7 words, and at least two specific details (a
-name, a number, or physical evidence).
+reversing closer, and at least two specific details (a name, a number,
+or physical evidence).
 
 | # | Variant | Words | Chars | Bytes | H | O | N | C | Total |
 |---|---------|-------|-------|-------|---|---|---|---|-------|
-| 1 | Our intern, Zoe, laminated my reminder as a coaster; the 9 a.m. budget meeting sat under my coffee. | 18 | 99 | 99 | 9.1 | 9.3 | 9.0 | 9.6 | **37.0** |
-| 2 | The tailor sewed my phone into my jacket lining; your 9 a.m. reminder is now formalwear. | 16 | 88 | 88 | 8.9 | 9.2 | 8.7 | 9.1 | 35.9 |
-| 3 | The plumber sealed my phone inside the wall at 7:30; it's still buzzing behind the bathroom tiles. | 17 | 98 | 98 | 8.7 | 9.0 | 8.8 | 9.2 | 35.7 |
-| 4 | My dog walker, Sam, took my badge on the 8 a.m. route; Biscuit has building access now. | 17 | 87 | 87 | 8.8 | 8.9 | 8.9 | 8.4 | 35.0 |
-| 5 | Our receptionist, Nina, badged me as a 'visiting vendor,' so security escorted me out of my own meeting. | 18 | 104 | 104 | 8.5 | 8.2 | 9.4 | 8.9 | 35.0 |
-| 6 | The barista wrote 'Q3 Review' on my cup, so I presented our losses to a very supportive oat latte. | 19 | 98 | 98 | 9.3 | 8.8 | 7.6 | 7.9 | 33.6 |
-| 7 | My mother-in-law, Carol, hid my car keys in the freezer 'for safekeeping'; they're now legally a frozen asset. | 18 | 110 | 110 | 8.4 | 8.6 | 8.5 | 8.0 | 33.5 |
-| 8 | The new security guard, Marcus, confiscated my badge for looking 'too relaxed,' then promoted himself to the meeting. | 18 | 117 | 117 | 8.6 | 8.4 | 8.0 | 8.2 | 33.2 |
-| 9 | Our IT tech, Priya, migrated my reminders to a printer in Ohio; it's been beeping since Tuesday. | 17 | 96 | 96 | 8.2 | 8.7 | 8.3 | 8.5 | 33.7 |
-| 10 | The beekeeper next door, Tom, moved his hive onto my porch; I negotiated with 40,000 coworkers. | 16 | 95 | 95 | 8.5 | 8.8 | 7.9 | 8.1 | 33.3 |
-| 11 | HR's wellness app, Breathe, muted my calendar for mindfulness; I achieved perfect, unemployed calm. | 14 | 99 | 99 | 8.3 | 8.5 | 8.6 | 7.8 | 33.2 |
-| 12 | My father-in-law, Hank, framed my printed agenda as 'modern art'; it's hanging over his fireplace. | 15 | 98 | 98 | 8.1 | 8.6 | 8.7 | 8.3 | 33.7 |
-| 13 | Our cleaning lady, Rosa, threw away my sticky-note system; apparently 'DO NOT THROW' looked like decoration. | 16 | 108 | 108 | 8.2 | 8.0 | 8.8 | 8.0 | 33.0 |
-| 14 | My grandma mailed my calendar to herself for the photos; she's now booked through Christmas. | 15 | 92 | 92 | 8.0 | 8.4 | 9.0 | 7.9 | 33.3 |
-| 15 | My barber, Leo, shaved '9 AM' backwards into my hair; I read it in the mirror at noon. | 18 | 86 | 86 | 8.1 | 8.9 | 7.7 | 7.8 | 32.5 |
-| 16 | The building manager painted over my office door number; Room 214 is now legally a wall. | 16 | 88 | 88 | 8.0 | 8.7 | 8.2 | 7.5 | 32.4 |
-| 17 | My optometrist dilated my pupils at 8:15; your invite looked like modern art until noon. | 15 | 88 | 88 | 7.8 | 8.1 | 8.9 | 7.6 | 32.4 |
-| 18 | The courier delivered my badge to the zoo's penguin exhibit; Gerald has been clocking in since Monday. | 17 | 102 | 102 | 8.6 | 8.9 | 7.4 | 7.2 | 32.1 |
+| 1 | My son's principal confiscated my phone at 8:30; it served detention through your 9 a.m. meeting. | 16 | 97 | 97 | 9.2 | 9.1 | 9.3 | 9.5 | **37.1** |
+| 2 | Room 214 hosted a wedding at nine; I assumed the budget meeting had eloped. | 14 | 75 | 75 | 9.0 | 8.9 | 8.8 | 8.6 | 35.3 |
+| 3 | I wrote '9 a.m. board meeting' on my forearm, then wore long sleeves to look professional. | 16 | 90 | 90 | 8.8 | 8.4 | 9.4 | 8.7 | 35.3 |
+| 4 | The movers shrink-wrapped my entire desk at 8:30; my calendar is still attending inside. | 14 | 88 | 88 | 8.7 | 9.0 | 8.5 | 8.8 | 35.0 |
+| 5 | I checked into Room 241 instead of 214 and napped through the meeting like a typo. | 16 | 82 | 82 | 8.6 | 8.8 | 8.7 | 8.4 | 34.5 |
+| 6 | I fed my printed agenda into the shredder to declutter; it now fits in a confetti cup. | 17 | 86 | 86 | 8.5 | 8.6 | 8.8 | 8.5 | 34.4 |
+| 7 | The bakery iced 'Q3 Review 9 a.m.' onto a cake; I ate my reminder before anyone arrived. | 17 | 88 | 88 | 8.9 | 8.8 | 7.9 | 8.0 | 33.6 |
+| 8 | Autocorrect changed 'board meeting' to 'brunch meeting,' so I brought croissants and no forecast. | 14 | 97 | 97 | 8.8 | 8.2 | 8.6 | 7.8 | 33.4 |
+| 9 | The librarian stamped my agenda 'due back Tuesday,' so I obediently returned it unread. | 14 | 87 | 87 | 8.4 | 8.7 | 8.5 | 8.1 | 33.7 |
+| 10 | My pharmacist, June, labeled my vitamins '9 a.m. sharp'; I swallowed the reminder and felt prepared. | 16 | 100 | 100 | 8.3 | 8.5 | 8.4 | 8.2 | 33.4 |
+| 11 | The elevator inspector, Ray, trapped us between floors at 8:55; we held a very vertical pre-meeting. | 16 | 100 | 100 | 8.4 | 8.6 | 8.0 | 8.0 | 33.0 |
+| 12 | Dad texted 'it's moved to Sunday,' meaning dinner; I respectfully moved your board meeting too. | 15 | 95 | 95 | 8.2 | 8.0 | 9.0 | 8.0 | 33.2 |
+| 13 | My horoscope said 'avoid important decisions before noon,' and I have never felt so professionally guided. | 16 | 106 | 106 | 8.5 | 7.9 | 8.8 | 7.4 | 32.6 |
+| 14 | Pest control sealed my office at 8:45; even the ants missed the meeting. | 13 | 72 | 72 | 8.3 | 8.4 | 8.6 | 7.6 | 32.9 |
+| 15 | My laptop updated for forty-seven minutes, then proudly reopened yesterday's calendar. | 11 | 86 | 86 | 8.0 | 7.6 | 9.2 | 7.8 | 32.6 |
+| 16 | Siri heard 'board meeting' as 'bored meeting' and mercifully never mentioned it again. | 13 | 86 | 86 | 8.4 | 7.8 | 8.5 | 7.7 | 32.4 |
+| 17 | My cat's vet, Dr. Lin, sedated Biscuit at eight; I absorbed the energy and missed everything. | 16 | 93 | 93 | 8.1 | 8.3 | 8.2 | 7.5 | 32.1 |
+| 18 | Our auctioneer, Pete, sold my desk chair for $40; I stood all morning and sat out the meeting. | 18 | 94 | 94 | 8.2 | 8.4 | 7.8 | 7.6 | 32.0 |
+
+Mechanisms are all distinct: school confiscation/detention, a wedding
+displacing the meeting, a body-written reminder hidden by clothing,
+movers shrink-wrapping a desk, a transposed room number, shredding the
+agenda, an iced cake eaten, autocorrect, a library due-date stamp,
+pharmacy labeling, an elevator inspection, an ambiguous family text, a
+horoscope, pest-control sealing, a software update, a voice-assistant
+mishearing, a sedated pet, and an auctioned chair.
 
 ## Winner
 
-> Our intern, Zoe, laminated my reminder as a coaster; the 9 a.m. budget
-> meeting sat under my coffee.
+> My son's principal confiscated my phone at 8:30; it served detention
+> through your 9 a.m. meeting.
 
-18 words, 99 characters, 99 UTF-8 bytes — inside the 19-word internal
-gate with margin. One desk scene, a named second person (Zoe) who
-actively causes the miss, an irreversible act (lamination cannot be
-undone), four specific details (Zoe, 9 a.m., budget meeting, the coffee
-itself as physical evidence), and a four-word reversing closer — the
-important meeting spent the morning *under my coffee*.
+16 words, 97 characters, 97 UTF-8 bytes — inside the 19-word internal
+gate with margin. One school-drop-off scene, a named-role second person
+(the principal) who actively causes the miss, a consequence that cannot
+be undone in time (the phone is locked away), three specific details
+(son, 8:30, 9 a.m.), and a reversing closer: the phone does not just
+sit in a drawer, it *serves detention* — the adult employee's reminder
+gets punished like a schoolkid, straight through the boss's meeting.
 
-## Why the winner beats the runner-up
+## Why the winner beats the runners-up
 
-The runner-up (#2, the tailor sewing the phone into the jacket lining
-so the reminder "is now formalwear") is nearly as original and two words
-shorter, but it asks the listener to supply an extra inference — why the
-tailor had the phone at all — and its laugh is a dry pun that lands a
-beat late. The winner needs no inference: an intern laminating a paper
-reminder into a coaster is instantly pictured, the cause of the miss is
-obvious, and the closer turns the whole budget meeting into a physical
-object trapped under a coffee cup. It also sounds like something a real
-employee would actually say, deadpan, while holding the coaster.
+The wedding variant (#2, the budget meeting "had eloped") is the
+wittiest closer in the set and two words shorter, but it explains
+arriving at the wrong room rather than forgetting, and "eloped" is a
+verbal pun that needs a beat. The forearm variant (#3) is the most
+natural spoken line, but a reminder written on skin sits close to
+familiar body-note territory and its twist is self-inflicted without a
+second person. The winner needs no inference at all: everyone pictures
+a principal confiscating a phone, the cause of the missed reminder is
+obvious, the two clock times make it feel like a real report, and the
+detention image lands in the same breath. It also sounds like something
+a real parent-employee would actually say to a boss, deadpan, at 9:05.
 
-The barista variant (#6) scored the highest raw humor, but presenting
-losses to an oat latte explains nothing about the missed meeting, so it
-lost on craft and natural delivery — the excuse has to survive being
-said to a boss.
-
-## Why the winner beats v1
+## Why the winner beats v1 and v2
 
 v1 ("My toddler renamed the invite 'Do Not Attend,' so I respected
-management's decision," 13 words / 84 bytes) is a clean pun, but it
-leans on a crowd-familiar toddler premise, its only evidence is text on
-a screen, and the twist is verbal rather than physical. The v2 winner
-moves to a fresh premise with a named culprit, an irreversible physical
-act, and a visual reversal — the meeting literally under the coffee —
-which reads as more original head-to-head while staying just as natural
-spoken aloud. It also carries more specific detail (a name, a time, a
-meeting type, and the cup) without crowding the sentence.
+management's decision," 13 words / 84 bytes) is a clean pun on a
+crowd-familiar toddler premise, with text on a screen as its only
+evidence. v2 ("Our intern, Zoe, laminated my reminder as a coaster; the
+9 a.m. budget meeting sat under my coffee," 18 words / 99 bytes) is
+physical and original, but lamination asks the listener to picture an
+unusual office act, and the meeting-under-coffee image is a static
+tableau. The v3 winner moves to a fresh setting (school drop-off), a
+fresh authority figure, and a consequence with a built-in clock: the
+phone is not merely hidden, it is being punished on a schedule that
+covers the meeting exactly. Two precise times, a cause anyone can
+verify in one image, and a closer that reverses who is in trouble —
+the phone, not the employee — should read as funnier and more original
+head-to-head while staying just as natural spoken aloud, in fewer
+words than v2.
