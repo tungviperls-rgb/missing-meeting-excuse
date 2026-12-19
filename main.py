@@ -7,6 +7,7 @@ one English sentence, at most 20 words, that an employee could say to
 their boss after completely forgetting an important meeting.
 """
 
+import os
 from pathlib import Path
 
 ENTRY = (
@@ -30,8 +31,11 @@ def check(entry: str) -> None:
 
 def main() -> None:
     check(ENTRY)
-    output_path = Path(__file__).parent / "entry.txt"
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or Path(__file__).parent)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / "entry.txt"
     output_path.write_text(ENTRY + "\n", encoding="utf-8")
+    os.chmod(output_path, 0o644)
     print(ENTRY)
 
 
