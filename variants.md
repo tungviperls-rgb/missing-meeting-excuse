@@ -1,68 +1,33 @@
-# Missing-meeting excuse — v6 internal variants
+# Variants — The Funniest Excuse for Missing a Meeting (v7)
 
-Brief: one English sentence, max 20 words (aim ≤19, ~80–110 characters): the funniest
-excuse an employee could say to their boss after completely forgetting an important
-meeting. Pairwise judge: humor > originality > natural spoken voice.
+Gate: one English sentence, max 20 words. Internal target: ≤18 words, 75–110 characters.
+Selection: one concrete scene + specific detail + short reversing closer; natural spoken excuse to a boss; pure bad-luck lines without a reversing consequence were cut.
 
-Mechanisms already used in v1–v5 and banned here: toddler renaming the invite
-"Do Not Attend"; intern using the reminder as a coaster; principal confiscating the
-phone / detention; goose taking the parking spot ("he outranked me"); Roomba eating
-the badge and being promoted employee of the month. Every variant below uses a
-different mechanism, not a rewording.
+1. (16 words, 94 chars, 94 bytes) My fridge notes said buy milk, call Mom, meeting Thursday; I nailed the first two beautifully.
+2. (17 words, 87 chars, 87 bytes) I rehearsed my update in the shower, the shower approved it, so I thought we were done.
+3. (14 words, 88 chars, 88 bytes) My calendar app updated overnight and filed the meeting under my spam folder's birthday.
+4. (16 words, 79 chars, 79 bytes) I set three alarms; my cat Kevin slept on all three like a furry snooze button.
+5. (15 words, 89 chars, 89 bytes) The elevator stopped at every floor, and floor nine's birthday cake made me legally late.
+6. (17 words, 84 chars, 84 bytes) I followed my GPS to the meeting room and it proudly delivered me to a broom closet.
+7. (15 words, 81 chars, 81 bytes) My smartwatch said stand up, so I stood in the hallway until it congratulated me.
+8. (16 words, 91 chars, 91 bytes) I was rehearsing my apology in the stairwell and missed the meeting by exactly one apology.
+9. (15 words, 83 chars, 83 bytes) My daughter hid my keys in her toy oven; apparently I'm baked until further notice.
+10. (14 words, 86 chars, 86 bytes) The office plant I water daily finally bloomed, and I couldn't abandon it mid-miracle.
+11. (15 words, 89 chars, 89 bytes) I joined from my phone, muted, and presented my ceiling fan for twenty confident minutes.
+12. (16 words, 86 chars, 86 bytes) My badge opened every door except the meeting room, which I now respect as a boundary.
+13. (15 words, 82 chars, 82 bytes) I practiced saying per my last email until it sounded rude, then panicked and hid.
+14. (16 words, 85 chars, 85 bytes) The fire drill ended, but our group chat voted to stay outside and finish the gossip.
+15. (16 words, 89 chars, 89 bytes) I arrived early, saw the empty room, assumed I'd been promoted out of meetings, and left.
+16. (16 words, 91 chars, 91 bytes) My toddler put my laptop in the laundry basket; it emerged smelling of lavender and regret.
+17. (14 words, 90 chars, 90 bytes) I took the stairs for my health and arrived spiritually younger but professionally absent.
+18. (16 words, 85 chars, 85 bytes) The meeting link opened my banking app, so I paid my rent and called it productivity.
+19. (15 words, 79 chars, 79 bytes) My neighbor's parrot learned my alarm sound and now snoozes me in my own voice.
+20. (15 words, 90 chars, 90 bytes) I waited for the meeting-starting ding; my microwave dinged first and I obeyed it instead.
+21. (13 words, 82 chars, 82 bytes) My notes app autocorrected boardroom to bored room, so I respectfully stayed away.
+22. (16 words, 81 chars, 81 bytes) I brought donuts for the team, ate one for courage, then needed a nap to recover.
+23. (16 words, 86 chars, 86 bytes) The security guard waved me in as the new intern, and honestly I enjoyed the demotion.
+24. (16 words, 82 chars, 82 bytes) I set my status to in a meeting so convincingly that even I believed I'd attended.
 
-Scoring: H = humor, O = originality, N = natural spoken voice, each /10.
+## Winner
 
-| # | Variant | Words | Chars | Bytes | H | O | N | Total |
-|---|---------|-------|-------|-------|---|---|---|-------|
-| 1 | Sorry, I was in the Zoom waiting room as 'Galaxy Tab A7' and nobody let the tablet in. | 18 | 86 | 86 | 9 | 9 | 9 | 27 |
-| 2 | Sorry, my AI assistant summarized the invite as 'optional' and booked me a nap instead. | 15 | 87 | 87 | 8 | 7 | 9 | 24 |
-| 3 | Sorry, my smartwatch thought I was dead at 9:00 and cancelled everything except my funeral playlist. | 16 | 100 | 100 | 9 | 8 | 7 | 24 |
-| 4 | Sorry, Grandma video-called at 9:00 to show me her tomatoes and hung up at 9:47. | 15 | 80 | 80 | 7 | 8 | 10 | 25 |
-| 5 | Sorry, I joined the wrong Zoom, presented for six minutes, and the strangers promoted me. | 15 | 89 | 89 | 9 | 7 | 8 | 24 |
-| 6 | Sorry, Google Maps sent me to our old office, where security gave me a tour and a cookie. | 18 | 89 | 89 | 8 | 7 | 8 | 23 |
-| 7 | Sorry, I locked my keys, phone, and dignity inside my car at 8:52 this morning. | 15 | 79 | 79 | 8 | 7 | 9 | 24 |
-| 8 | Sorry, the office dog stole my shoe at 8:55 and security chased him until 9:40. | 15 | 79 | 79 | 8 | 7 | 8 | 23 |
-| 9 | Sorry, I got stuck in the revolving door with the CEO's birthday cake and we both missed it. | 18 | 92 | 92 | 8 | 8 | 7 | 23 |
-| 10 | Sorry, I joined at 9 a.m. Tokyo time, waved at an empty room, and proudly logged off. | 17 | 85 | 85 | 8 | 7 | 8 | 23 |
-| 11 | Sorry, the invite landed in spam next to a prince offering me $4 million. | 14 | 73 | 73 | 7 | 6 | 9 | 22 |
-| 12 | Sorry, I set five alarms and my phone updated overnight and moved them all to Sunday. | 16 | 85 | 85 | 7 | 6 | 9 | 22 |
-| 13 | Sorry, my neighbor's parrot learned my alarm and kept hitting snooze in my voice. | 14 | 81 | 81 | 8 | 8 | 6 | 22 |
-| 14 | Sorry, my fridge beeped 'door open' all night, so I slept in the kitchen guarding the cheese. | 17 | 93 | 93 | 8 | 8 | 7 | 23 |
-| 15 | Sorry, my landlord changed the locks at 8:55, so I attended from the hallway in my socks. | 17 | 89 | 89 | 7 | 7 | 8 | 22 |
-| 16 | Sorry, the elevator stopped between floors and security rescued everyone except the guy holding coffee. | 15 | 103 | 103 | 8 | 7 | 7 | 22 |
-| 17 | Sorry, my neighbor's kid sold my bike back to me at 9:00 and I had to negotiate. | 17 | 80 | 80 | 8 | 8 | 7 | 23 |
-| 18 | Sorry, I rehearsed my slides for my cat, she fell asleep, and I took that as approval. | 17 | 86 | 86 | 7 | 7 | 8 | 22 |
-| 19 | Sorry, the fire drill started at 9:00 and the warden made me hold the 'all clear' sign. | 17 | 87 | 87 | 7 | 7 | 8 | 22 |
-| 20 | Sorry, the dentist numbed half my face and I smiled through the wrong Zoom for 40 minutes. | 17 | 90 | 90 | 8 | 7 | 7 | 22 |
-| 21 | Sorry, I got locked in the supply closet and the team voted to keep me there until lunch. | 18 | 89 | 89 | 8 | 7 | 7 | 22 |
-| 22 | Sorry, my son set my alarm as a dinosaur roar, so I hid under the blanket until 10. | 18 | 83 | 83 | 8 | 8 | 7 | 23 |
-
-## Winner: #1
-
-> Sorry, I was in the Zoom waiting room as 'Galaxy Tab A7' and nobody let the tablet in.
-
-18 words, 86 characters, 86 bytes — inside the ≤19-word aim with margin.
-
-Why it wins the internal round:
-
-- One concrete scene everyone has lived: staring at a Zoom waiting room under a
-  default device name. The specific name 'Galaxy Tab A7' is the name/number detail
-  the winning formula wants, and it does the character work — the employee was
-  present the whole time, just not recognizable as a person.
-- The closer reverses identity, not just outcome: "nobody let the tablet in"
-  reframes the speaker as the object, so the boss (who presumably ran the waiting
-  room) is quietly implicated. Short, deadpan, no extra clause.
-- Natural spoken voice: it is exactly how someone would actually say this to a
-  boss, and it is even verifiable — which makes the absurdity land harder.
-- Runner-up #4 (Grandma's tomatoes, 25) is warmer and very natural but gentler;
-  #5 was penalized because its promotion closer repeats v5's mechanism, and #2's
-  AI-assistant angle is the most crowded mechanism in a 2026 field.
-
-Why it beats v5 (Roomba ate the badge, promoted employee of the month): v5's gag
-needs a machine to commit the crime and ends on a promotion punchline, which is
-funny but clearly invented — nobody could say it to a boss with a straight face,
-and "promoted" closers are common in this field. v6 keeps the same formula
-(one scene + one culprit + specific detail + reversing closer) but the culprit is
-the meeting's own waiting room, the detail is a real device name, and the reversal
-("the tablet") is shorter and more deadpan. It reads as a true story told well,
-which pairwise judges reward on naturalness without giving up humor or originality.
+#19 — the most visual scene, a specific culprit, and the reversing closer "in my own voice" lands last. Runners-up: #24 (status paradox), #15 (promoted out of meetings), #11 (ceiling fan presentation).
